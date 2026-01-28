@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حلول نمو الأعمال</title>
+  <!-- style.css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- VIDEO BACKGROUND -->
+  <div class="video-bg">
+    <video autoplay muted loop playsinline>
+      <source src="video.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <!-- COLOR OVERLAY -->
+  <div class="video-overlay"></div>
+<nav class="top-nav">
+  <a href="profile.pdf" download class="download-btn" data-ar="تحميل ملفنا التعريفي (PDF)"
+    data-en="Download Our Profile (PDF)">
+  </a>
+</nav>
+
+  <!-- LANGUAGE SWITCH -->
+  <div class="lang-switch">
+    <button onclick="setLang('ar')">AR</button>
+    <button onclick="setLang('en')">EN</button>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+
+      <div class="hero-content">
+        <h1 data-ar="نسبق الزمن.. والآلة تفكّر سعودي"
+          data-en="Ahead of time… and the machine thinks Saudi."></h1>
+
+        <p data-ar="الذكاء الاصطناعي عندنا مو مجرد “موضة”—هو محرّك يختصر الوقت والمسافات ويضاعف أثر الفكرة. نوظّف تقنيات التوليد لإنتاج صور وفيديوهات بإخراج مبهر، ونرفع الجودة والدقة عشان تطلع النتيجة على مستوى براندك."
+          data-en="For us, artificial intelligence isn’t just a ‘trend’—it’s an engine that saves time, bridges distances, and amplifies the impact of your ideas. We leverage generative technologies to create stunning images and videos, enhancing quality and precision so the results reflect your brand at its best."></p>
+        <p data-ar="نروّض التقنية ونعلّمها “السنع” عشان تخدم هدفك—من ستايل بصري وهوية، إلى مخرجات جاهزة للحملات والسوشال. والنتيجة؟ إنتاج أسرع، أفكار أجرأ، وشغل سابق وقته… بروحنا وبلهجتنا."
+          data-en="We tame technology and teach it ‘refinement’ so it serves your goals—from visual style and brand identity to campaign-ready and social-ready outputs. The result? Faster production, bolder ideas, and work ahead of its time… all with our spirit and our voice."></p>
+        <div class="bullets">
+          <div class="bullet" data-ar="موجه لسوق الشركات" data-en="Built for B2B markets"></div>
+          <div class="bullet" data-ar="نتائج قابلة للقياس" data-en="Measurable results"></div>
+          <div class="bullet" data-ar="بدون التزامات طويلة" data-en="No long-term commitments"></div>
+        </div>
+      </div>
+
+      <div class="form-box">
+        <h2 data-ar="احصل على استشارة مجانية" data-en="Get a Free Consultation"></h2>
+
+        <p data-ar="اترك بياناتك وسيتواصل فريقنا خلال 24 ساعة."
+          data-en="Leave your details and our team will contact you within 24 hours."></p>
+
+        <form>
+          <div class="form-group">
+            <label data-ar="الاسم الكامل" data-en="Full Name"></label>
+            <input type="text" required>
+          </div>
+
+          <div class="form-group">
+            <label data-ar="البريد الإلكتروني" data-en="Email"></label>
+            <input type="email" required>
+          </div>
+
+          <div class="form-group">
+            <label data-ar="رقم الهاتف" data-en="Phone"></label>
+            <input type="tel">
+          </div>
+
+          <div class="form-group">
+            <label data-ar="اسم الشركة" data-en="Company"></label>
+            <input type="text">
+          </div>
+
+          <button type="submit" data-ar="طلب الاستشارة الآن" data-en="Request Consultation"></button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF -->
+  <section class="social-proof">
+    <div class="social-inner">
+      <p data-ar="موثوق من قبل شركات تقنية ووكالات وشركات نامية"
+        data-en="Trusted by tech companies, agencies, and growing businesses"></p>
+
+      <div class="logos">
+        <div class="logo">شركة A</div>
+        <div class="logo">شركة B</div>
+        <div class="logo">شركة C</div>
+        <div class="logo">شركة D</div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+
+      document.querySelectorAll('[data-ar]').forEach(el => {
+        el.textContent = el.dataset[lang];
+      });
+    }
+
+    setLang('ar');
+  </script>
+
+</body>
+
+</html>
